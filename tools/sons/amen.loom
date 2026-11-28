@@ -1,0 +1,5 @@
+# son de base « amen » (4.7 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 102
+kick: x . x . . . . . . . x x . . . . | gain 0.9
+snare: . . . . x . . x . x . . x . . x | gain 0.7
+hat: x x x x x x x x x x x x x x x x | gain 0.35

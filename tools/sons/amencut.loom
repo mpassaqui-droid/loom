@@ -1,0 +1,3 @@
+# son de base « amencut » (0.27 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 60
+snare: x | crush 8 | gain 0.8

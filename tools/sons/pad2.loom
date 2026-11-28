@@ -1,0 +1,3 @@
+# son de base « pad2 » (12.0 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 20
+pad: c3 | supersaw | lp 900 | env 1.5 1 0.8 3 | gain 0.3

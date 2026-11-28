@@ -1,0 +1,3 @@
+# son de base « clap2 » (0.27 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 60
+clap: x | hp 900 | gain 0.8

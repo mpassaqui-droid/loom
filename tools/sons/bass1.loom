@@ -1,0 +1,3 @@
+# son de base « bass1 » (2.0 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 60
+bass: c3 | saw | sub 0.6 | lp 500 | env 0.005 1.2 0.4 0.6 | gain 0.5

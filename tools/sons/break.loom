@@ -1,0 +1,5 @@
+# son de base « break » (1.42 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 169
+kick: x . . . . . x . . . x . . . . . | gain 0.9
+snare: . . . . x . . . . . . . x . . . | gain 0.7
+hat: x . x . x . x . x . x . x . x . | gain 0.35

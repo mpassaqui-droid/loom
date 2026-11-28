@@ -1,0 +1,3 @@
+# son de base « hoover » (0.35 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 60
+hoover: c3 | supersaw | bend -12 0.25 | env 0.005 0.2 0.7 0.1 | gain 0.4

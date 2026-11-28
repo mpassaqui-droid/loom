@@ -1,0 +1,3 @@
+# son de base « ride » (1.1 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 60
+ride: c5 | square | ring 1.4 | hp 3000 | noise 0.6 | env 0.001 0.9 0 0.2 | gain 0.3

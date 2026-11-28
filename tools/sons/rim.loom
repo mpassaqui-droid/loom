@@ -1,0 +1,3 @@
+# son de base « rim » (0.05 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 60
+rim: g4 | tri | hp 700 | env 0.001 0.04 0 0.01 | gain 0.6

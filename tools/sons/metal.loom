@@ -1,0 +1,3 @@
+# son de base « metal » (0.43 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 60
+metal: c5 | bell | ring 2.3 | env 0.001 0.4 0 0.03 | gain 0.3

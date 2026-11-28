@@ -1,0 +1,3 @@
+# son de base « bottle » (0.23 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 60
+bottle: g4 | sine | vowel o | env 0.001 0.2 0 0.03 | gain 0.5

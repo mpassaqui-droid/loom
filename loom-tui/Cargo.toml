@@ -1,0 +1,26 @@
+[package]
+name = "loom-tui"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Terminal live-coding client for LOOM — the same engine, native audio, runs in your terminal like a tracker."
+
+[package.metadata.deb]
+name = "loom"
+maintainer = "Munay Passaqui"
+section = "sound"
+depends = "libasound2"
+extended-description = "LOOM : un langage de live-coding musical, dans le terminal, avec son moteur audio natif."
+assets = [["target/release/loom", "usr/bin/", "755"]]
+
+[[bin]]
+name = "loom"
+path = "src/main.rs"
+
+[dependencies]
+loom-core = { path = "../loom-core" }
+loom-audio = { path = "../loom-audio" }
+loom-app = { path = "../loom-app" }
+ratatui = "0.30"        # terminal UI (re-exports crossterm for key input / raw mode)
+
+# Run with:  cargo run -p loom-tui --release

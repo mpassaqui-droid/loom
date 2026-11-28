@@ -1,0 +1,3 @@
+# son de base « tabla » (1.3 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 60
+tabla: c3 | sine | bend -4 0.4 | fm 1.5 1 | env 0.001 1.1 0 0.2 | gain 0.6

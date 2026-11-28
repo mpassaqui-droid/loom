@@ -1,0 +1,3 @@
+# son de base « breath » (0.5 s), fait par LOOM. tools/sons/fabrique.sh
+bpm: 60
+breath: c3 | sine | noise 1 | hp 800 | env 0.15 0.2 0 0.15 | gain 0.4
